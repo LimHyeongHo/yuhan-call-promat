@@ -263,7 +263,8 @@
             font-weight: 700;
         }
 
-        .field input:not([type="radio"]) {
+        .field input:not([type="radio"]),
+        .field textarea {
             display: block;
             width: 100%;
             min-height: 42px;
@@ -275,7 +276,16 @@
             font-size: .9375rem;
         }
 
-        .field input::placeholder {
+        .memo-field {
+            margin-top: 18px;
+        }
+
+        .memo-field textarea {
+            resize: vertical;
+        }
+
+        .field input::placeholder,
+        .field textarea::placeholder {
             color: #65756a;
             opacity: 1;
         }
@@ -569,6 +579,10 @@
                         학생별 안내문 생성 <span class="arrow-mark" aria-hidden="true"></span>
                     </button>
                 </form>
+                <div class="field memo-field">
+                    <label for="memo">통화 메모</label>
+                    <textarea id="memo" rows="5" placeholder="재연락 시각이나 통화 내용을 적어 두세요."></textarea>
+                </div>
             </section>
 
             <div class="scripts">
